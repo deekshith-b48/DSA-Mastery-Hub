@@ -1,0 +1,35 @@
+// Java Build Configuration for DSA Mastery Hub
+
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.3.1'
+    
+    // Benchmarking
+    implementation 'org.openjdk.jmh:jmh-core:1.35'
+    annotationProcessor 'org.openjdk.jmh:jmh-generator-annprocess:1.35'
+    
+    // Utilities
+    implementation 'com.google.guava:guava:31.1-jre'
+}
+
+sourceCompatibility = '17'
+targetCompatibility = '17'
+
+application {
+    mainClass = 'com.dsamastery.Main'
+}
+
+test {
+    useJUnit()
+}
+

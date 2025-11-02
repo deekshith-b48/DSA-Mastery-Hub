@@ -1,0 +1,30 @@
+# Python Dependencies for DSA Mastery Hub
+
+# Numerical and Scientific Computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0
+
+# Performance Profiling
+timeit
+memory_profiler>=0.60.0
+line_profiler>=4.0.0
+
+# Code Quality
+black>=23.3.0
+flake8>=6.0.0
+pylint>=2.17.0
+
+# Documentation
+sphinx>=7.0.0
+
+# Utilities
+tqdm>=4.65.0
+
